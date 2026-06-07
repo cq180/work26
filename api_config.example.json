@@ -1,0 +1,8 @@
+[
+  {
+    "alias": "example",
+    "api_key": "sk-your-api-key",
+    "api_url": "https://api.example.com/v1",
+    "name": "your-model-name"
+  }
+]

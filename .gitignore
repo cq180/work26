@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build outputs
+build/
+dist/
+*.spec
+*.exe
+
+# Local config, secrets, and state
+api_config.json
+api_configs.json
+window_state.json
+.env
+.env.*
+*.log
+*.tmp
+*.bak
+*.local
+
+# Local scripts / generated reports / sensitive notes
+*.vbs
+*test*.txt
+*test*.ps1
+*test*.py
+对话.txt
+
+# Large local/generated assets
+work_reporter.png
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
